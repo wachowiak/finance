@@ -1,0 +1,6 @@
+{
+  "_opis": "Polityka zdarzen korporacyjnych (uzupelnienie SPEC v10.1, decyzja D8 z 2026-10-04). Wpisuj tylko na podstawie obiektywnych zrodel (ESPI/EBI, komunikat GPW lub KNF). type: tender_100 = wezwanie na 100% akcji; delisting = decyzja o wycofaniu z obrotu; suspended = zawieszenie obrotu. tender_100/delisting: spolka nie moze wejsc do portfela, trzymana jest sprzedawana przy rebalansie (albo zapis na wezwanie, jesli zapisy koncza sie wczesniej - decyzja czlowieka). suspended: tylko adnotacja w raporcie. Wezwania czesciowe (ponizej 100%) NIE sa objete regula. Klucze zaczynajace sie od _ sa ignorowane.",
+  "events": {
+    "_PRZYKLAD": {"type": "tender_100", "note": "wezwanie na 100% akcji, zapisy do 2026-10-20, ESPI 12/2026", "since": "2026-09-01"}
+  }
+}

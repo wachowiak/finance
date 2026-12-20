@@ -1,0 +1,13 @@
+{
+  "_opis": "Progi decyzyjne backtestu point-in-time (A5 / D10). MUSZA zostac zatwierdzone (approved=true) PRZED pierwszym uruchomieniem pit_backtest.py i potem nie wolno ich zmieniac. premium = CAGR strategii PIT minus CAGR uniwersum rownowazonego PIT (oba brutto, ten sam okres). coverage = odsetek par (spolka, miesiac) z czlonkostwa w indeksach, dla ktorych sa ceny.",
+  "approved": true,
+  "premium_confirmed": 0.05,
+  "premium_rejected": 0.02,
+  "min_coverage": 0.9,
+  "decisions": {
+    "CONFIRMED": "premia >= premium_confirmed i coverage >= min_coverage: strategia kontynuowana; dopuszczalna decyzja o kapitale zgodnie z protokolem M1",
+    "REJECTED": "premia < premium_rejected i coverage >= min_coverage: wstrzymac zwiekszanie kapitalu, przeglad decyzyjny strategii (bez automatycznej sprzedazy)",
+    "INCONCLUSIVE": "wynik pomiedzy progami albo coverage < min_coverage: dalszy forward-test bez zwiekszania kapitalu; uzupelnic dane i powtorzyc"
+  },
+  "_zatwierdzone": "2026-10-04 przez uzytkownika (Marcin): >=5 p.p. potwierdza, <2 p.p. odrzuca, pokrycie min 90%"
+}

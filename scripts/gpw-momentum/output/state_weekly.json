@@ -1,0 +1,17 @@
+{
+  "last_rebalance": "2026-10-01",
+  "holdings": {
+    "ASB.WA": 0.125,
+    "XTB.WA": 0.125,
+    "PCO.WA": 0.125,
+    "GPW.WA": 0.125,
+    "CMP.WA": 0.125,
+    "BFT.WA": 0.125,
+    "PKO.WA": 0.125,
+    "DIG.WA": 0.125
+  },
+  "cash_weight": 0.0,
+  "loss_carry": 0.0,
+  "realized_by_year": {},
+  "capital": 500000
+}

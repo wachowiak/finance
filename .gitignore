@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Python
+scripts/gpw-momentum/venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Editors
+.idea/
+.vscode/
+
+# Secrets — tokens live in the macOS keychain, never in the repo
+.env
+*.env
+*.pem
+*.key
+
+# Raw broker exports / statements (uploaded to Google Drive, not versioned)
+*.Csv
+*.csv
+ibkr_report_*.xml
