@@ -1,6 +1,6 @@
 #!/bin/bash
 # Fetch the IBKR Flex query statement and upload it to Google Drive
-# (domo:reports/ibkr/input/ibkr_report_<YYYYMMDD>.xml).
+# (finance:reports/ibkr/input/ibkr_report_<YYYYMMDD>.xml).
 # Scheduled via launchd (daily 03:00 + at login): ~/Library/LaunchAgents/com.mhw.ibkr-flex-upload.plist
 set -euo pipefail
 
@@ -12,7 +12,7 @@ TOKEN="$(security find-generic-password -s ibkr-flex-token -w)" || {
   echo "ERROR: cannot read ibkr-flex-token from keychain" >&2; exit 1; }
 QUERY_ID='1604041'
 BASE_URL='https://ndcdyn.interactivebrokers.com/AccountManagement/FlexWebService'
-REMOTE_DIR='domo:reports/ibkr/input'
+REMOTE_DIR='finance:reports/ibkr/input'
 # Local date: a login just after midnight must stamp today, not yesterday (UTC)
 DATE_STAMP="$(date +%Y%m%d)"
 OUT_FILE="$(mktemp -t "ibkr_report_${DATE_STAMP}")"

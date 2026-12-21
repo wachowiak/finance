@@ -1,6 +1,6 @@
 #!/bin/bash
 # Upload GPW portfolio exports from ~/Downloads to Google Drive
-# (domo:reports/gpw/input), overwriting the files already there,
+# (finance:reports/gpw/input), overwriting the files already there,
 # then remove them from ~/Downloads.
 # eMAKLER exports without a suffix are IKE, the " (1)" ones are IKZE.
 set -euo pipefail
@@ -9,7 +9,7 @@ set -euo pipefail
 export PATH="/opt/homebrew/bin:$PATH"
 
 SRC_DIR="$HOME/Downloads"
-REMOTE_DIR='domo:reports/gpw/input'
+REMOTE_DIR='finance:reports/gpw/input'
 
 log() { echo "$(date -u '+%Y-%m-%dT%H:%M:%SZ') $*"; }
 

@@ -17,7 +17,7 @@ set -uo pipefail  # no -e: upload even if Python fails, so ERROR_*.md reaches Dr
 
 export PATH="/opt/homebrew/bin:$PATH"  # rclone
 cd "$(dirname "$0")"
-REMOTE="domo:reports/momentum gpw/input"
+REMOTE="finance:reports/momentum gpw/input"
 
 log() { echo "== $(date '+%F %T') $* =="; }
 

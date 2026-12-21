@@ -2,7 +2,7 @@
 
 Personal scripts and resources for managing my investments: broker report
 collection (IBKR, mBank eMAKLER IKE/IKZE) and a momentum strategy on GPW.
-Everything ends up in Google Drive via `rclone` (remote `domo:`), where the
+Everything ends up in Google Drive via `rclone` (remote `finance:`), where the
 reports are analysed further.
 
 ## Layout
@@ -22,7 +22,7 @@ launchd/                  LaunchAgent plists that schedule the scripts
 
 ## Setup
 
-Prerequisites: macOS, Homebrew, `rclone` with a configured `domo:` remote
+Prerequisites: macOS, Homebrew, `rclone` with a configured `finance:` remote
 (Google Drive), Python 3.
 
 ```sh
@@ -41,9 +41,9 @@ security add-generic-password -s ibkr-flex-token -a "$USER" -w '<token>'
 
 | Script | When | Collects | Uploaded to |
 |--------|------|----------|-------------|
-| `gpw-momentum/gpw-momentum.sh` | Saturday 10:00 (weekly + monthly) and 1st/2nd of the month 07:00 (monthly only) (launchd; on wake if the Mac was asleep) | Runs `momentum-selection.py`: WIG20/mWIG40/sWIG80 members and sectors from bankier.pl, ~3y of daily prices from Yahoo Finance → weekly and monthly portfolio selections (`weekly_*.md`, `monthly_*.md`), strategy state (`state_*.json`), caches, `ERROR_*.md` on a crash | `domo:reports/momentum gpw/input/` (copy of `scripts/gpw-momentum/output/`) |
-| `ibkr-flex-upload.sh` | Daily 03:00 + at login (launchd; every run re-uploads, overwriting that day's file) | IBKR Flex query statement (query `1604041`) as XML | `domo:reports/ibkr/input/ibkr_report_<YYYYMMDD>.xml` |
-| `emakler-gpw-upload.sh` | Manually, after downloading the exports to `~/Downloads` | mBank eMAKLER exports for IKE and IKZE: portfolio and transaction history (`eMAKLER_*.Csv`), plus `ike.json` / `ikze.json`; deleted from `~/Downloads` after upload | `domo:reports/gpw/input/` (overwrites existing files) |
+| `gpw-momentum/gpw-momentum.sh` | Saturday 10:00 (weekly + monthly) and 1st/2nd of the month 07:00 (monthly only) (launchd; on wake if the Mac was asleep) | Runs `momentum-selection.py`: WIG20/mWIG40/sWIG80 members and sectors from bankier.pl, ~3y of daily prices from Yahoo Finance → weekly and monthly portfolio selections (`weekly_*.md`, `monthly_*.md`), strategy state (`state_*.json`), caches, `ERROR_*.md` on a crash | `finance:reports/momentum gpw/input/` (copy of `scripts/gpw-momentum/output/`) |
+| `ibkr-flex-upload.sh` | Daily 03:00 + at login (launchd; every run re-uploads, overwriting that day's file) | IBKR Flex query statement (query `1604041`) as XML | `finance:reports/ibkr/input/ibkr_report_<YYYYMMDD>.xml` |
+| `emakler-gpw-upload.sh` | Manually, after downloading the exports to `~/Downloads` | mBank eMAKLER exports for IKE and IKZE: portfolio and transaction history (`eMAKLER_*.Csv`), plus `ike.json` / `ikze.json`; deleted from `~/Downloads` after upload | `finance:reports/gpw/input/` (overwrites existing files) |
 
 ## Scheduling
 
