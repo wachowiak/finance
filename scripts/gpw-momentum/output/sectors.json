@@ -1,111 +1,115 @@
 {
   "11B": {
     "sector": "gry",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "1AT": {
     "sector": "nieruchomości",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "ABE": {
     "sector": "handel hurtowy",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "ABS": {
     "sector": "informatyka",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "ACP": {
     "sector": "informatyka",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
+  },
+  "ACT": {
+    "sector": "handel hurtowy",
+    "fetched": "2026-12-20"
   },
   "AGO": {
     "sector": "media",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "ALE": {
     "sector": "handel internetowy",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "ALR": {
     "sector": "banki",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "AMB": {
     "sector": "artykuły spożywcze",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "AMC": {
     "sector": "wyposażenie domu",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "ANR": {
     "sector": "handel internetowy",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "APR": {
     "sector": "motoryzacja",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "APT": {
     "sector": "przemysł elektromaszynowy",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "ARH": {
     "sector": "nieruchomości",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "ARL": {
     "sector": "odzież i kosmetyki",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "ASB": {
     "sector": "handel hurtowy",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "ASE": {
     "sector": "informatyka",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "AST": {
     "sector": "artykuły spożywcze",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "ATC": {
     "sector": "drewno i papier",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "ATR": {
     "sector": "budownictwo",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "ATT": {
     "sector": "chemia",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "BCX": {
     "sector": "biotechnologia",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "BDX": {
     "sector": "budownictwo",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "BFT": {
     "sector": "rekreacja i wypoczynek",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "BHW": {
     "sector": "banki",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "BIO": {
     "sector": "produkcja leków",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "BLO": {
     "sector": "gry",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "BMC": {
     "sector": "przemysł elektromaszynowy",
@@ -113,439 +117,443 @@
   },
   "BNP": {
     "sector": "banki",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "BOS": {
     "sector": "banki",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "BRS": {
     "sector": "hutnictwo",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "CAR": {
     "sector": "motoryzacja",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "CBF": {
     "sector": "nowe technologie",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "CDR": {
     "sector": "gry",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "CIG": {
     "sector": "gry",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "CLN": {
     "sector": "produkcja leków",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "CMP": {
     "sector": "informatyka",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "COG": {
     "sector": "hutnictwo",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "CPS": {
     "sector": "telekomunikacja",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "CRI": {
     "sector": "nowe technologie",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "CRJ": {
     "sector": "gry",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "CRQ": {
     "sector": "nowe technologie",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "CTX": {
     "sector": "biotechnologia",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "DAD": {
     "sector": "handel internetowy",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "DAT": {
     "sector": "informatyka",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "DCR": {
     "sector": "budownictwo",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "DIA": {
     "sector": "ochrona zdrowia - pozostałe",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "DIG": {
     "sector": "media",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "DNP": {
     "sector": "sieci handlowe",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "DOM": {
     "sector": "nieruchomości",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "DVL": {
     "sector": "nieruchomości",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "EAT": {
     "sector": "rekreacja i wypoczynek",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "EBP": {
     "sector": "banki",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "ECH": {
     "sector": "nieruchomości",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "ELT": {
     "sector": "budownictwo",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "ENA": {
     "sector": "energia",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "ENT": {
     "sector": "transport i logistyka",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "EUR": {
     "sector": "sieci handlowe",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "FRO": {
     "sector": "budownictwo",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "FTE": {
     "sector": "wyposażenie domu",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "GNS": {
     "sector": "dobra konsumpcyjne - pozostałe",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "GPP": {
     "sector": "informatyka",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "GPW": {
     "sector": "rynek kapitałowy",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "GRX": {
     "sector": "górnictwo",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "HUG": {
     "sector": "gry",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "ICE": {
     "sector": "ochrona zdrowia - pozostałe",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "IMC": {
     "sector": "artykuły spożywcze",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "ING": {
     "sector": "banki",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "JSW": {
     "sector": "górnictwo",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "KGH": {
     "sector": "górnictwo",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "KGN": {
     "sector": "energia",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "KRU": {
     "sector": "wierzytelności",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "KTY": {
     "sector": "hutnictwo",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "LBW": {
     "sector": "odzież i kosmetyki",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "LPP": {
     "sector": "odzież i kosmetyki",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "LWB": {
     "sector": "górnictwo",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "MBK": {
     "sector": "banki",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "MBR": {
     "sector": "recykling",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "MCI": {
     "sector": "działalność inwestycyjna",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "MDG": {
     "sector": "sprzęt i materiały medyczne",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "MDV": {
     "sector": "odzież i kosmetyki",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "MIL": {
     "sector": "banki",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "MLG": {
     "sector": "nieruchomości",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "MNC": {
     "sector": "hutnictwo",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "MRB": {
     "sector": "budownictwo",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "MRC": {
     "sector": "sprzęt i materiały medyczne",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "MSZ": {
     "sector": "budownictwo",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "MUR": {
     "sector": "nieruchomości",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "NEU": {
     "sector": "dystrybucja leków",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "NWG": {
     "sector": "przemysł elektromaszynowy",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "OND": {
     "sector": "energia",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "OPL": {
     "sector": "telekomunikacja",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "OPN": {
     "sector": "handel internetowy",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
+  },
+  "PAS": {
+    "sector": "informatyka",
+    "fetched": "2026-12-20"
   },
   "PCO": {
     "sector": "sieci handlowe",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "PCR": {
     "sector": "chemia",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "PEO": {
     "sector": "banki",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "PEP": {
     "sector": "energia",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "PGE": {
     "sector": "energia",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "PKN": {
     "sector": "paliwa i gaz",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "PKO": {
     "sector": "banki",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "PLW": {
     "sector": "gry",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "PXM": {
-    "sector": "budownictwo",
-    "fetched": "2026-09-27"
+    "sector": "budow",
+    "fetched": "2026-12-20"
   },
   "PZU": {
     "sector": "ubezpieczenia",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "QRS": {
     "sector": "rynek kapitałowy",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "RBW": {
     "sector": "rekreacja i wypoczynek",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "REX": {
     "sector": null,
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "ROB": {
     "sector": "nieruchomości",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "RVU": {
     "sector": "biotechnologia",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "S2B": {
     "sector": "biotechnologia",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "SCP": {
     "sector": "biotechnologia",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "SCW": {
     "sector": "nowe technologie",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "SEL": {
     "sector": "budownictwo",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "SGN": {
     "sector": "informatyka",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "SKA": {
     "sector": "budownictwo",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "SLV": {
     "sector": "biotechnologia",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "SNK": {
     "sector": "motoryzacja",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "SNT": {
     "sector": "biotechnologia",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "STP": {
     "sector": "hutnictwo",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "STX": {
     "sector": "transport i logistyka",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "SVE": {
     "sector": "produkcja leków",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "TAR": {
     "sector": "artykuły spożywcze",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "TEN": {
     "sector": "gry",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "TOA": {
     "sector": "handel hurtowy",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "TOR": {
     "sector": "budownictwo",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "TPE": {
-    "sector": "energia",
-    "fetched": "2026-09-27"
+    "sector": "energ",
+    "fetched": "2026-12-20"
   },
   "TXT": {
     "sector": "informatyka",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "UNI": {
     "sector": "budownictwo",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "UNT": {
     "sector": "paliwa i gaz",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "VGO": {
     "sector": "przemysł elektromaszynowy",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "VOT": {
     "sector": "ubezpieczenia",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "VOX": {
     "sector": "sprzęt i materiały medyczne",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "VRC": {
     "sector": "informatyka",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "VRG": {
     "sector": "odzież i kosmetyki",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "WLT": {
     "sector": "przemysł elektromaszynowy",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "WPL": {
     "sector": "media",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "WWL": {
     "sector": "artykuły spożywcze",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "XTB": {
     "sector": "rynek kapitałowy",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "ZAB": {
     "sector": "sieci handlowe",
@@ -553,10 +561,10 @@
   },
   "ZEP": {
     "sector": "energia",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   },
   "ZRE": {
     "sector": "przemysł elektromaszynowy",
-    "fetched": "2026-09-27"
+    "fetched": "2026-12-20"
   }
 }

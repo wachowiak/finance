@@ -1,17 +1,25 @@
 {
-  "last_rebalance": "2026-09",
+  "last_rebalance": "2026-11",
   "holdings": {
-    "ASB.WA": 0.125,
-    "XTB.WA": 0.125,
-    "PCO.WA": 0.125,
-    "GPW.WA": 0.125,
-    "CMP.WA": 0.125,
-    "BFT.WA": 0.125,
-    "PKO.WA": 0.125,
-    "DIG.WA": 0.125
+    "ASB.WA": 0.1073027328654353,
+    "PCO.WA": 0.1404098363821071,
+    "GPW.WA": 0.13258771400883304,
+    "CMP.WA": 0.13316695053203462,
+    "BFT.WA": 0.17541810324856755,
+    "DIG.WA": 0.10038494276160961,
+    "ALE.WA": 0.10536486010070646,
+    "PGE.WA": 0.10536486010070646
   },
   "cash_weight": 0.0,
   "loss_carry": 0.0,
   "realized_by_year": {},
-  "capital": 500000
+  "capital": 500000,
+  "asof": "2026-11-30",
+  "weights_basis": "stored weights drifted with prices from 2026-09-30 close to 2026-11-30 close",
+  "implementation": {
+    "CAP_MODE": "cash",
+    "SECTOR_SOURCE": "spec",
+    "VOL_NAN_REJECT": true
+  },
+  "nav_index": 0.9766984908808626
 }

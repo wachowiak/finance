@@ -1,8 +1,9 @@
 {
-  "fetched": "2026-10-04 16:53",
+  "fetched": "2026-12-20 17:47",
   "WIG20": {
     "ALR": "ALIOR",
     "ALE": "ALLEGRO",
+    "BFT": "BENEFIT",
     "BDX": "BUDIMEX",
     "CDR": "CDPROJEKT",
     "DNP": "DINOPL",
@@ -19,8 +20,7 @@
     "PKN": "PKNORLEN",
     "PKO": "PKOBP",
     "PZU": "PZU",
-    "TPE": "TAURONPE",
-    "ZAB": "ZABKA"
+    "TPE": "TAURONPE"
   },
   "MWIG40": {
     "ABE": "ABPL",
@@ -29,8 +29,8 @@
     "ACP": "ASSECOPOL",
     "ASE": "ASSECOSEE",
     "APR": "AUTOPARTN",
-    "BFT": "BENEFIT",
     "BNP": "BNPPPL",
+    "CMP": "COMP",
     "CRI": "CREOTECH",
     "CBF": "CYBERFLKS",
     "CPS": "CYFRPLSAT",
@@ -66,6 +66,7 @@
   },
   "SWIG80": {
     "11B": "11BIT",
+    "ACT": "ACTION",
     "AGO": "AGORA",
     "AMB": "AMBRA",
     "AMC": "AMICA",
@@ -84,12 +85,10 @@
     "LWB": "BOGDANKA",
     "BRS": "BORYSZEW",
     "BOS": "BOS",
-    "BMC": "BUMECH",
     "CTX": "CAPTORTX",
     "CIG": "CIGAMES",
     "CLN": "CLNPHARMA",
     "COG": "COGNOR",
-    "CMP": "COMP",
     "CRJ": "CREEPYJAR",
     "CRQ": "CRQUANTUM",
     "DAD": "DADELO",
@@ -116,6 +115,7 @@
     "GNS": "NIEWIADOW",
     "OND": "ONDE",
     "OPN": "OPONEO.PL",
+    "PAS": "PASSUS",
     "PCR": "PCCROKITA",
     "PLW": "PLAYWAY",
     "QRS": "QUERCUS",

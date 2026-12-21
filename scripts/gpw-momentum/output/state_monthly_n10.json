@@ -1,0 +1,24 @@
+{
+  "last_rebalance": "2026-11",
+  "holdings": {
+    "ASB.WA": 0.1,
+    "ALE.WA": 0.1,
+    "BFT.WA": 0.1,
+    "DIG.WA": 0.1,
+    "PCO.WA": 0.1,
+    "PGE.WA": 0.1,
+    "CAR.WA": 0.1,
+    "TOA.WA": 0.1,
+    "GPW.WA": 0.1,
+    "KGN.WA": 0.1
+  },
+  "cash_weight": 0.0,
+  "asof": "2026-11-30",
+  "capital": 500000,
+  "weights_basis": "no holdings",
+  "implementation": {
+    "CAP_MODE": "cash",
+    "SECTOR_SOURCE": "spec",
+    "VOL_NAN_REJECT": true
+  }
+}
